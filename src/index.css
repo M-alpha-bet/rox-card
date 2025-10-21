@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "satoshi";
+  src: url("/fonts/Satoshi-Regular.otf");
+}
+
+@theme {
+  --font-bodyText: "satoshi";
+  --color-primary: #3b8c4e;
+  --color-accent: #3b82f6;
+  --color-secondary: #1a1f1a;
+  --color-highlight: #ffffff;
+}
+
+@layer utilities {
+  body {
+    @apply bg-secondary font-bodyText text-highlight font-medium m-0;
+  }
+
+  h1 {
+    @apply leading-[40px] text-[40px] font-bold;
+  }
+
+  h2 {
+    @apply leading-[25px] text-[25px] font-bold;
+  }
+
+  h3 {
+    @apply md:leading-[30px] leading-[23px] text-[25px] lg:text-[35px] font-bold;
+  }
+
+  .nav-link {
+    @apply text-white/90 hover:text-accent cursor-pointer text-[40px] md:text-[17px] transition-colors duration-300;
+  }
+}
